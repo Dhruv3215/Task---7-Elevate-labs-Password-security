@@ -1,0 +1,69 @@
+ Malicious Browser Extensions — InDepth Research
+
+Browser extensions are small software programs that customize browsing experiences. While most are harmless and useful, some are designed with malicious intent, putting privacy and security at risk.
+
+
+
+1>. Common Threats from Malicious Extensions
+
+1. Data Harvesting
+    Extensions can read sensitive data entered into websites (e.g., passwords, credit card numbers).
+    Some harvest email addresses, browsing history, and online habits for resale.
+
+2. Ad Injection
+    Malicious extensions insert unwanted ads, banners, or popups into websites.
+    Can degrade user experience and lead to malicious websites.
+
+3. Tracking & Profiling
+    Track users’ browsing activities across sites to build detailed behavioral profiles.
+    This data is often sold to advertisers or other third parties.
+
+4. Cryptojacking
+    Use your computer’s CPU in the background to mine cryptocurrency without consent.
+    Leads to slower performance and increased energy usage.
+
+5. Redirect Hijacking
+    Modify search engine settings or redirect users to phishing/malware sites.
+
+
+
+2.. Techniques Used by Malicious Extensions
+
+ Overbroad Permissions
+  Request unnecessary access to “read and change all your data on all websites,” enabling them to intercept any data you view or enter.
+
+ Code Injection
+  Inject JavaScript into legitimate websites to modify content or steal credentials.
+
+ Update Abuse
+  Initially behave normally to pass store review, then add malicious code in later updates.
+
+ External Script Loading
+  Load scripts from attackercontrolled servers, bypassing store’s code review.
+
+
+
+3>. Case Study — Real Incidents
+
+ DataSpii Scandal (2019)
+  Multiple Chrome and Firefox extensions collected browsing data from millions of users and sold it to third parties.
+  
+ Fake Ad Blockers (2018)
+  Over 20 million Chrome users installed fake ad blocker extensions that injected ads instead of blocking them.
+
+ Crypto Mining Extensions
+  Several extensions found in 2020 that used victims’ computers to mine Monero cryptocurrency.
+
+
+
+4>. Prevention and Mitigation
+
+ Install extensions only from official browser stores (Chrome Web Store, Firefox Addons).
+ Carefully read permission requests and decline unnecessary ones.
+ Keep both browser and extensions updated.
+ Use security tools (e.g., antivirus, browser safe browsing mode).
+ Regularly review installed extensions and remove those not actively needed.
+
+
+Summary
+While extensions can enhance productivity, they can also be used as stealthy attack vectors. Adopting cautious installation practices, combined with regular audits and the principle of least privilege for permissions, greatly reduces the attack surface.
